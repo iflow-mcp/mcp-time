@@ -1,5 +1,5 @@
 {
-  "name": "@theo.foobar/mcp-time",
+  "name": "@iflow-mcp/mcp-time",
   "version": "VERSION",
   "description": "A mcp server providing standardized tools to perform time and date-related operations",
   "keywords": [
